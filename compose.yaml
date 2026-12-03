@@ -134,7 +134,7 @@ services:
   db:
     # Pinned to match the production server's patch version (Debian bookworm's
     # postgresql-15).
-    image: postgres:15.19
+    image: postgres:15.20
     profiles:
       - test
       - swift-test
